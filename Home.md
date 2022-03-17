@@ -6,7 +6,7 @@ This Programm is a basic and small command-line solution to starting a diffrent 
 
 To install the programm just use this git-command:
 
-`git clone https://github.com/Thesacraft/mode_of_starting_programms`
+`git clone https://github.com/Thesacraft/start_programms`
 
 
 
